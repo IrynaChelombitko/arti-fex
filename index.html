@@ -5,17 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arti-Fex · AI art prints (design concept)</title>
 <meta name="description" content="Arti-Fex is a design concept for an online store of AI art prints. Clickable prototype by Iryna Chelombitko.">
+<link rel="canonical" href="https://irynachelombitko.github.io/arti-fex/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arti-Fex">
 <meta property="og:title" content="Arti-Fex · AI art prints (design concept)">
 <meta property="og:description" content="Clickable prototype of a concept online store. Design by Iryna Chelombitko.">
-<meta property="og:image" content="https://irynachelombitko.github.io/arti-fex/cover.jpg">
+<meta property="og:image" content="https://irynachelombitko.github.io/arti-fex/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arti-Fex wordmark with a phone showing the store and two framed prints">
 <meta property="og:url" content="https://irynachelombitko.github.io/arti-fex/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arti-Fex · AI art prints (design concept)">
+<meta name="twitter:description" content="Clickable prototype of a concept online store. Design by Iryna Chelombitko.">
+<meta name="twitter:image" content="https://irynachelombitko.github.io/arti-fex/og.jpg">
 <meta name="theme-color" content="#F4F1EA">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -4 260 272'%3E%3Cpath fill='%23C8452D' fill-rule='evenodd' d='M74 68h72l50-56 14 116-100 127L10 128 24 12zm70 32H76v90h68z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -4 260 272'%3E%3Cpath fill='%23C8452D' fill-rule='evenodd' d='M74 68h72l50-56 14 116-100 127L10 128 24 12zm70 32H76v90h68z'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="it-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="is-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(is-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(is-400i.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:400;font-display:swap;src:url(it-400.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:500;font-display:swap;src:url(it-500.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url(it-600.woff2) format("woff2")}
 :root{--paper:#F4F1EA;--stone:#EAE5DB;--card:#FBF9F5;--ink:#161513;--graphite:#5F5A51;--line:#DCD5C8;--accent:#C8452D;--pad:64px;--serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -58,6 +73,8 @@ h1 i,h2 i{font-style:italic}
 .mmenu .note{margin-top:auto;font-size:13px;color:var(--graphite)}
 
 /* home */
+.concept{display:flex;align-items:center;gap:8px;margin-top:30px;font:500 13px var(--sans);color:var(--graphite)}.concept i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.demonote{background:var(--stone);border-radius:10px;padding:14px 18px;font-size:15px;line-height:1.45;color:var(--graphite);margin:-8px 0 30px;max-width:680px}.demonote b{color:var(--ink);font-weight:500}
 .hero{display:grid;grid-template-columns:minmax(0,520px) 1fr;gap:40px;padding:36px var(--pad) 80px;align-items:center}
 .hero h1{font-size:92px;line-height:.95;letter-spacing:-2px;margin:22px 0 26px}
 .hero p{font-size:18px;line-height:1.5;color:var(--graphite);max-width:400px;margin-bottom:34px}
@@ -212,6 +229,7 @@ h1 i,h2 i{font-style:italic}
 .about .ph{aspect-ratio:4/3}
 
 /* search, toast, lightbox */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px}.skip:focus{left:8px}
 #app:focus{outline:none}
 .search{position:fixed;left:0;right:0;top:0;z-index:75;background:var(--paper);border-bottom:1px solid var(--line);transform:translateY(-102%);visibility:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1),visibility 0s .25s;max-height:100vh;overflow:auto}
@@ -253,7 +271,7 @@ select.field{appearance:none;-webkit-appearance:none;background-image:url("data:
 .sline{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
 .sline .ph{aspect-ratio:3/4;border-radius:4px}.sline small{display:block;color:var(--graphite);font-size:13px}.sline b{font-weight:500}
 .promo{display:grid;grid-template-columns:1fr auto;gap:8px;margin:16px 0 4px}
-.promo .field{padding:12px 14px;background:var(--paper)}.promo button{border:1px solid var(--ink);border-radius:10px;padding:0 16px;font:500 14px var(--sans)}.promo button:hover{background:var(--ink);color:var(--paper)}
+.promo .field{padding:12px 14px;background:var(--paper)}.promo .field[readonly]{color:var(--graphite)}.promo button{border:1px solid var(--ink);border-radius:10px;padding:0 16px;font:500 14px var(--sans)}.promo button:hover{background:var(--ink);color:var(--paper)}
 .pmsg{font-size:13px;color:var(--graphite);min-height:18px}.pmsg.ok{color:var(--ink)}.pmsg.no{color:var(--accent)}
 .tr{display:flex;justify-content:space-between;gap:16px;padding:6px 0;font-size:15px}.tr.big{font:500 20px var(--sans);border-top:1px solid var(--line);margin-top:10px;padding-top:16px}
 .doc{padding:56px var(--pad) 96px;max-width:980px}
@@ -292,6 +310,7 @@ details p{padding:0 0 18px;color:var(--graphite);max-width:600px}
 .empty p{margin-bottom:22px}
 .drawer footer{padding:22px 28px 28px;border-top:1px solid var(--line)}
 .subt{display:flex;justify-content:space-between;font:500 18px var(--sans);margin-bottom:6px}
+.subd{display:flex;justify-content:space-between;font-size:14px;color:var(--graphite);margin:-2px 0 6px}
 .ship{font-size:13px;color:var(--graphite);margin-bottom:18px}
 .bar{height:3px;background:var(--line);border-radius:2px;margin:-8px 0 18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ink)}
 .demo{font-size:13px;color:var(--graphite);margin-top:14px;text-align:center}
@@ -320,7 +339,8 @@ details p{padding:0 0 18px;color:var(--graphite);max-width:600px}
   .hero h1{font-size:52px;letter-spacing:-1px;margin:14px 0 14px}
   .hero p{font-size:16px;margin-bottom:22px}
   .acts .btn{width:100%}
-  .stream{height:340px;gap:12px;order:-1}.stream .colm{gap:12px}
+  .stream{height:340px;gap:12px;order:-1}
+.hero{position:relative}.hero .concept{position:absolute;top:34px;left:var(--pad);z-index:3;margin:0;padding:7px 12px 7px 10px;border-radius:999px;background:rgba(244,241,234,.94);box-shadow:0 2px 12px rgba(22,21,19,.1);color:var(--ink)}.stream .colm{gap:12px}
   .sec{padding:56px var(--pad)}.sec.t0{padding-top:8px}
   .shead{margin-bottom:24px}.shead h2,.sizes h2{font-size:40px}
   .cols{grid-template-columns:repeat(2,1fr);gap:24px 12px}.col h3{font-size:22px}
@@ -408,7 +428,7 @@ details p{padding:0 0 18px;color:var(--graphite);max-width:600px}
     <nav aria-label="Shop"><h3>Shop</h3><a href="#/shop">All prints</a><a href="#/collections">Collections</a><a href="#/commission">Commission</a></nav>
     <nav aria-label="Help"><h3>Help</h3><a href="#/shipping">Shipping &amp; returns</a><a href="#/faq">FAQ</a><a href="#/contact">Contact</a></nav>
     <nav aria-label="Your prints"><h3>You</h3><a href="#/saved">Saved</a><a href="#/orders">Orders</a></nav>
-    <form id="news" novalidate><h3><label for="nmail">New prints, once a month</label></h3><div class="nrow"><input class="field" id="nmail" type="email" placeholder="Email" autocomplete="email"><button class="btn" type="submit">Subscribe</button></div><p class="err" id="e-news" aria-live="polite"></p></form>
+    <form id="news" novalidate><h3><label for="nmail">New prints, once a month</label></h3><div class="nrow"><input class="field" id="nmail" type="email" placeholder="Email" autocomplete="email" aria-describedby="e-news"><button class="btn" type="submit">Subscribe</button></div><p class="err" id="e-news" aria-live="polite"></p></form>
   </div>
   <div class="wrap fbot"><span>Design concept by <a href="https://www.behance.net/Iryna_chelombitko" target="_blank" rel="noopener">Iryna Chelombitko</a>. Not a real store.</span><span>No payments, no tracking. What you type stays in this browser.</span></div>
 </footer>
@@ -424,6 +444,7 @@ details p{padding:0 0 18px;color:var(--graphite);max-width:600px}
 <noscript><p style="padding:40px;text-align:center">Arti-Fex is an interactive prototype and needs JavaScript to run.</p></noscript>
 
 <script>
+function goY(y){try{window.scrollTo({top:y,behavior:"instant"})}catch(e){window.scrollTo(0,y)}}
 const ART={13:['Two Vessels','Still life',79],14:['Pomegranate','Still life',79],15:['Calla','Still life',79],16:['Lviv Morning','Old Towns',69],17:['Lisbon Tram','Old Towns',69],18:['Prague Roofs','Old Towns',59],19:['Blue Muse','Portraits',89],20:['Man in a Hat','Portraits',79],21:['Red Scarf','Portraits',79],22:['Fox Library','Storybook',69],23:['Paper Boat','Storybook',69],24:['Tree Bookshop','Storybook',69],5:['Cloud Koi','Glass',69],4:['Glass Orchid','Glass',59],6:['Luna','Glass',59],10:['Bloom Head','Collage',79],11:['Moon Hand','Collage',59],12:['Paper Heron','Collage',59]};
 const TAGS={13:'vases ceramic beige calm neutral',14:'fruit red table linen',15:'flower white lily calm',16:'lviv tram street ukraine watercolor city',17:'lisbon tram yellow portugal watercolor city',18:'prague roofs czech watercolor city',19:'woman face blue paint',20:'man hat face paint',21:'woman red scarf face paint',22:'fox books library night kids children nursery',23:'boat lighthouse girl fox sea books kids children nursery',24:'tree shop snow winter owl kids children nursery',5:'fish koi clouds moon night purple',4:'orchid flower purple night',6:'moon night purple',10:'statue flowers pink halftone',11:'hand moon halftone',12:'bird heron pink halftone'};
 const ORDER=[22,19,16,14,17,13,20,5,23,21,10,24,15,18,4,11,6,12];
@@ -455,6 +476,7 @@ const save=()=>LS.set('afx-cart',cart);
 const price=(id,s,f=0)=>ART[id][2]+SIZES[s][2]+FRAMES[f][1][s];
 const count=()=>cart.reduce((a,l)=>a+l.q,0);
 const total=()=>cart.reduce((a,l)=>a+l.q*price(l.id,l.s,l.f),0);
+const goods=()=>{const t=sums(0); return Math.round((t.sub-t.disc)*100)/100};
 const sums=(ship=0)=>{const sub=total(), disc=promo?Math.round(sub*PROMO[promo]*100)/100:0; const sh=!cart.length?0:(ship===0&&sub-disc>=FREE?0:SHIP[ship][2]); return {sub,disc,ship:sh,tot:Math.round((sub-disc+sh)*100)/100}};
 const lineName=l=>`${SIZES[l.s][0]} cm${l.f?', '+FRAMES[l.f][0].toLowerCase()+' frame':''}`;
 let pstate={s:0,f:0,q:1,view:'print'}, cstate={size:1,style:0,ref:null}, sortBy='new', ckship=0;
@@ -465,7 +487,7 @@ const colLinks=()=>COLS.map(c=>`<a href="#/shop/${slug(c[0])}">${esc(c[0])}</a>`
 
 function home(){
   const colm=ids=>{const one=ids.map(i=>`<a href="#/print/${i}" tabindex="-1" aria-hidden="true"><img src="s${i}.jpg" alt="" width="600" height="800"></a>`).join('');return `<div class="colm">${one}${one}</div>`};
-  return `<section class="hero"><div><div class="lbl">AI art prints, 6 collections</div><h1>Art for <i>your space,</i> made just for you</h1><p>Original AI art, printed gallery-grade on archival paper.</p><div class="acts"><a class="btn" href="#/shop">Browse the gallery</a><a class="link" href="#/commission">Commission a piece</a></div></div>
+  return `<section class="hero"><div><div class="lbl">AI art prints, 6 collections</div><h1>Art for <i>your space,</i> made just for you</h1><p>Original AI art, printed gallery-grade on archival paper.</p><div class="acts"><a class="btn" href="#/shop">Browse the gallery</a><a class="link" href="#/commission">Commission a piece</a></div><p class="concept"><i aria-hidden="true"></i>Interactive design concept</p></div>
   <div class="stream" aria-hidden="true">${colm([17,19,22,13,5])}${colm([10,16,23,20,14])}${colm([24,21,4,18,12])}</div></section>
   <section class="sec t0"><div class="shead"><h2>Six <i>collections</i></h2><a class="link" href="#/collections">View all</a></div><div class="cols">${COLS.map(([t,,ids])=>`<a class="col" href="#/shop/${slug(t)}"><div class="ph"><img src="s${ids[0]}.jpg" alt="${esc(t)} collection" loading="lazy" width="600" height="800"></div><div class="row"><h3>${esc(t)}</h3><span>3 prints</span></div></a>`).join('')}</div></section>
   <section class="sec"><div class="sizes"><div class="ph"><img src="wall.jpg" alt="Three framed prints above a sofa" loading="lazy" width="1200" height="896"></div><div><div class="lbl">Sizes</div><h2>Prints in every size</h2>${SIZES.map(([s,l,a])=>`<div class="srow"><b>${s}</b><span>${l}, cm</span><em>from $${59+a}</em></div>`).join('')}<div style="margin-top:34px"><a class="btn" href="#/shop">Choose a print</a></div></div></div></section>
@@ -500,13 +522,28 @@ function saved(){
   return `<section class="sec" style="padding-top:56px"><h1 class="page-h" style="margin-bottom:40px">Saved</h1>${fav.length?grid(fav):`<p style="color:var(--graphite);max-width:520px;font-size:17px;margin-bottom:26px">Nothing saved yet. Tap the heart on any print to keep it here.</p><a class="btn" href="#/shop">Browse the gallery</a>`}</section>`;
 }
 
+function stageHTML(id){
+  const [n]=ART[id]; const {s,f,view}=pstate; const fw=f?8:0, w=((SIZES[s][3]+fw)/360*100).toFixed(2);
+  return view==='scale'?`<div class="big scale"><div class="room"><span class="cap">${SIZES[s][0]} cm above a 200 cm sofa</span><div class="rp f${f}" style="width:${w}%;aspect-ratio:${SIZES[s][3]+fw}/${SIZES[s][4]+fw}"><img src="s${id}.jpg" alt="${esc(n)}, ${SIZES[s][0]} cm${f?', '+FRAMES[f][0].toLowerCase()+' frame':''}, shown to scale above a 200 cm sofa"></div>${SOFA}</div></div>`:`<div class="big"><button class="zoom" data-act="zoom" data-id="${id}" aria-label="Enlarge ${esc(n)}"><div class="art f${f}"><img src="a${id}.jpg" alt="${esc(n)}, art print${f?' in a '+FRAMES[f][0].toLowerCase()+' frame':''}" width="900" height="1200"></div></button></div>`;
+}
+function showStage(){
+  const st=$('.gal .big'); if(!st) return;
+  const hb=($('.nav')||{getBoundingClientRect:()=>({bottom:0})}).getBoundingClientRect().bottom;
+  const bb=vis('.buybar'); const bottom=bb?bb.getBoundingClientRect().top:innerHeight;
+  const r=st.getBoundingClientRect(), v=$('.views').getBoundingClientRect();
+  const need=r.top<hb+8||v.bottom>bottom-8;
+  if(!need) return;
+  const dy=Math.min(r.top-hb-12, v.bottom-(bottom-12)>0&&(v.bottom-r.top)<(bottom-hb-24)?v.bottom-(bottom-12):r.top-hb-12);
+  const smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try{window.scrollBy({top:dy,behavior:smooth?'smooth':'instant'})}catch(e){window.scrollBy(0,dy)}
+}
 function product(id){
   if(!ART[id]) return notfound();
   const [n,c]=ART[id]; const {s,f,q,view}=pstate; const p=price(id,s,f);
   const others=ORDER.filter(i=>ART[i][1]===c&&i!=id); const recent=seen.filter(i=>i!=id&&!others.includes(i)).slice(0,4);
   const qty=`<div class="qty" role="group" aria-label="Quantity"><button data-act="q-" aria-label="Decrease quantity">−</button><span data-q>${q}</span><button data-act="q+" aria-label="Increase quantity">+</button></div>`;
   const fw=f?8:0, w=((SIZES[s][3]+fw)/360*100).toFixed(2);
-  const stage=view==='scale'?`<div class="big scale"><div class="room"><span class="cap">${SIZES[s][0]} cm above a 200 cm sofa</span><div class="rp f${f}" style="width:${w}%;aspect-ratio:${SIZES[s][3]+fw}/${SIZES[s][4]+fw}"><img src="s${id}.jpg" alt="${esc(n)} to scale on a wall"></div>${SOFA}</div></div>`:`<div class="big"><button class="zoom" data-act="zoom" data-id="${id}" aria-label="Enlarge ${esc(n)}"><div class="art f${f}"><img src="a${id}.jpg" alt="${esc(n)}, art print${f?' in a '+FRAMES[f][0].toLowerCase()+' frame':''}" width="900" height="1200"></div></button></div>`;
+  const stage=stageHTML(id);
   const on=fav.includes(id);
   return `<p class="crumbs"><a href="#/shop">Shop</a> / <a href="#/shop/${slug(c)}">${esc(c)}</a> / ${esc(n)}</p>
   <section class="prod"><div class="gal">${stage}<div class="views" role="group" aria-label="View"><button data-view="print" aria-pressed="${view==='print'}">Print</button><button data-view="scale" aria-pressed="${view==='scale'}">On a wall, to scale</button></div></div>
@@ -522,32 +559,33 @@ function product(id){
 
 function commission(){
   const pr=CSIZES[cstate.size];
-  return `<section class="cm"><form id="brief" novalidate><div class="lbl">Commission</div><h1>A piece made <i>for your room</i></h1>
-  <div class="step"><span class="n">01</span><div><h2><label for="idea">Your idea</label></h2><textarea class="field" id="idea" rows="4" placeholder="A calm night lake with a heron and a small fox on the shore, for a kid’s bedroom. Deep teal and warm amber."></textarea><p class="err" id="e-idea"></p><input type="file" id="ref" accept="image/*" hidden><div class="refrow" id="refrow"><button type="button" data-act="ref-pick">Add a reference image</button><span style="color:var(--graphite)">Optional</span></div></div></div>
+  return `<section class="cm"><form id="brief" novalidate><div class="lbl">Commission</div><h1>A piece made <i>for your room</i></h1><p class="demonote"><b>Demo brief.</b> Made-up details are fine. Nothing is sent: the brief is saved only in this browser.</p>
+  <div class="step"><span class="n">01</span><div><h2><label for="idea">Your idea</label></h2><textarea class="field" id="idea" aria-describedby="e-idea" rows="4" placeholder="A calm night lake with a heron and a small fox on the shore, for a kid’s bedroom. Deep teal and warm amber."></textarea><p class="err" id="e-idea"></p><input type="file" id="ref" accept="image/*" hidden><div class="refrow" id="refrow"><button type="button" data-act="ref-pick">Add a reference image</button><span style="color:var(--graphite)">Optional</span></div></div></div>
   <div class="step"><span class="n">02</span><div><h2>Size</h2><div class="opts" role="group" aria-label="Size">${CSIZES.map(([s,p],k)=>`<button type="button" class="opt" data-csize="${k}" aria-pressed="${k===cstate.size}"><b>${s}</b><span>from $${p}</span></button>`).join('')}</div></div></div>
   <div class="step"><span class="n">03</span><div><h2>Style</h2><div class="styles" role="group" aria-label="Style">${STYLES.map(([i,t],k)=>`<button type="button" class="sty" data-cstyle="${k}" aria-pressed="${k===cstate.style}"><img src="s${i}.jpg" alt="" loading="lazy"><span>${t}</span></button>`).join('')}</div></div></div>
-  <div class="step"><span class="n">04</span><div><h2>Contact</h2><div class="two"><input class="field" id="cname" placeholder="Your name" aria-label="Your name" autocomplete="name"><input class="field" id="cmail" type="email" placeholder="Email" aria-label="Email" autocomplete="email"></div><p class="err" id="e-mail"></p></div></div>
-  <div style="margin-top:34px"><button class="btn" type="submit">Send my brief</button></div></form>
+  <div class="step"><span class="n">04</span><div><h2>Contact</h2><div class="two"><input class="field" id="cname" placeholder="Your name" aria-label="Your name" autocomplete="name"><input class="field" id="cmail" type="email" placeholder="Email" aria-label="Email" autocomplete="email" aria-describedby="e-mail"></div><p class="err" id="e-mail"></p></div></div>
+  <div style="margin-top:34px"><button class="btn" type="submit">Save demo brief</button></div></form>
   <aside class="side"><div class="lbl">What happens next</div><ol><li><b>1</b>Sketches in 48 h</li><li><b>2</b>Two rounds of edits</li><li><b>3</b>Pay once you love it</li><li><b>4</b>Printed and shipped</li></ol><div class="tot"><span class="lbl" data-cs>${pr[0]}</span><b data-cp>$${pr[1]}</b></div></aside></section>`;
 }
+function briefPage(no){const d=briefs.find(x=>x.no===no); return d?sent(d):notfound()}
 function sent(d){
-  return `<section class="sent"><div class="lbl">Commission ${esc(d.no)}</div><h1>Brief <i>sent</i></h1><p>Thank you${d.name?', '+esc(d.name):''}. In a real store the first sketches would arrive within 48 hours.</p><p>This is a design concept: the brief is kept only in this browser and is not sent anywhere.</p>
+  return `<section class="sent"><div class="lbl">Commission ${esc(d.no)}</div><h1>Demo brief <i>saved</i></h1><p>Thank you${d.name?', '+esc(d.name):''}. In a real store the first sketches would arrive within 48 hours.</p><p>Nothing was sent. The brief is saved only in this browser, so this page stays here after a reload. Find it later under <a class="plain" href="#/orders">Orders</a>.</p>
   <dl><div><dt>Idea</dt><dd>${esc(d.idea)}</dd></div><div><dt>Size</dt><dd>${CSIZES[d.size][0]} cm, from $${CSIZES[d.size][1]}</dd></div><div><dt>Style</dt><dd>${STYLES[d.style][1]}</dd></div>${d.ref?`<div><dt>Reference</dt><dd>${esc(d.ref)}</dd></div>`:''}<div><dt>Email</dt><dd>${esc(d.mail)}</dd></div></dl>
   <div class="acts"><a class="btn" href="#/shop">Back to the gallery</a><button class="link" data-act="brief-new">Write another brief</button></div></section>`;
 }
 
 /* checkout */
-const F=(id,label,o={})=>`<div class="fl"><label for="${id}">${label}${o.opt?' (optional)':''}</label><input class="field" id="${id}" type="${o.type||'text'}" autocomplete="${o.ac||'off'}" value="${esc(o.v||'')}"${o.opt?'':' required'}${o.mode?` inputmode="${o.mode}"`:''}><p class="err" id="e-${id}"></p></div>`;
+const F=(id,label,o={})=>`<div class="fl"><label for="${id}">${label}${o.opt?' (optional)':''}</label><input class="field" id="${id}" type="${o.type||'text'}" autocomplete="${o.ac||'off'}" aria-describedby="e-${id}" value="${esc(o.v||'')}"${o.opt?'':' required'}${o.mode?` inputmode="${o.mode}"`:''}><p class="err" id="e-${id}"></p></div>`;
 function sumBox(){
   const t=sums(ckship);
   return `<h2>Order</h2>${cart.map(l=>`<div class="sline"><div class="ph"><img src="s${l.id}.jpg" alt=""></div><div>${esc(ART[l.id][0])}${l.q>1?' × '+l.q:''}<small>${lineName(l)}</small></div><b>${money(l.q*price(l.id,l.s,l.f))}</b></div>`).join('')}
-  <div class="promo"><input class="field" id="promo" placeholder="Promo code" aria-label="Promo code" value="${esc(promo)}" autocomplete="off" autocapitalize="characters"><button type="button" data-act="promo">Apply</button></div><p class="pmsg ${promo?'ok':''}" id="pmsg" aria-live="polite">${promo?`${promo} applied, 10% off.`:'For the demo, try ARTI10.'}</p>
+  <div class="promo"><input class="field" id="promo" placeholder="Promo code" aria-label="Promo code" aria-describedby="pmsg" value="${esc(promo)}" autocomplete="off" autocapitalize="characters"${promo?' readonly':''}>${promo?`<button type="button" data-act="promo-rm">Remove</button>`:`<button type="button" data-act="promo">Apply</button>`}</div><p class="pmsg ${promo?'ok':''}" id="pmsg" aria-live="polite">${promo?`${esc(promo)} applied, 10% off. Free shipping is counted after the discount.`:'For the demo, try ARTI10.'}</p>
   <div class="tr"><span>Subtotal</span><span>${money(t.sub)}</span></div>${t.disc?`<div class="tr"><span>Discount</span><span>−${money(t.disc)}</span></div>`:''}<div class="tr"><span>Shipping</span><span>${t.ship?money(t.ship):'Free'}</span></div><div class="tr big"><span>Total</span><span data-tot>${money(t.tot)}</span></div>`;
 }
 function checkout(){
   if(!cart.length) return `<section class="doc"><h1>Checkout</h1><p>Your cart is empty.</p><div class="acts" style="margin-top:26px"><a class="btn" href="#/shop">Browse the gallery</a></div></section>`;
   const a=LS.get('afx-addr',{})||{}; const sub=sums(0).sub-sums(0).disc;
-  return `<section class="ck"><form id="ckform" novalidate><h1>Checkout</h1>
+  return `<section class="ck"><form id="ckform" novalidate><h1>Checkout</h1><p class="demonote" id="ck-demo"><b>Demo checkout.</b> Made-up details are fine. Nothing is charged, sent or shipped, and what you type stays in this browser.</p>
   <fieldset><legend>Contact</legend>${F('ck-email','Email',{type:'email',ac:'email',v:a.email})}<label class="check"><input type="checkbox" id="ck-news"> Email me when new prints arrive</label></fieldset>
   <fieldset><legend>Delivery address</legend><div class="frow"><div class="fl"><label for="ck-country">Country</label><select class="field" id="ck-country" autocomplete="country-name">${COUNTRIES.map(c=>`<option${c===(a.country||'Ukraine')?' selected':''}>${c}</option>`).join('')}</select></div></div>
   <div class="frow c2">${F('ck-fn','First name',{ac:'given-name',v:a.fn})}${F('ck-ln','Last name',{ac:'family-name',v:a.ln})}</div>
@@ -555,7 +593,7 @@ function checkout(){
   <div class="frow c3">${F('ck-city','City',{ac:'address-level2',v:a.city})}${F('ck-zip','Postal code',{ac:'postal-code',v:a.zip})}${F('ck-apt','Apartment',{ac:'address-line2',v:a.apt,opt:1})}</div>
   <div class="frow">${F('ck-phone','Phone for the courier',{type:'tel',ac:'tel',v:a.phone,opt:1,mode:'tel'})}</div></fieldset>
   <fieldset><legend>Shipping</legend>${SHIP.map(([n,d,p],k)=>`<label class="radio"><input type="radio" name="ship" value="${k}"${k===ckship?' checked':''}><span><b>${n}</b><small>${d}</small></span><span>${k===0&&sub>=FREE?'Free':'$'+p}</span></label>`).join('')}</fieldset>
-  <fieldset><legend>Payment</legend><div class="paynote"><b>No payment in this prototype</b>Arti-Fex is a design concept. Placing the order charges nothing and ships nothing. The details above are kept only in this browser so the confirmation page can show them.</div></fieldset>
+  <fieldset><legend>Payment</legend><div class="paynote"><b>No payment in this prototype</b>There is no card step. The details above are kept only in this browser so the confirmation page can show them.</div></fieldset>
   <button class="btn wide" type="submit"><span>Place demo order · <span data-tot2>${money(sums(ckship).tot)}</span></span></button></form>
   <aside class="sum" id="sum" aria-label="Order summary">${sumBox()}</aside></section>`;
 }
@@ -572,13 +610,14 @@ function order(no){
 }
 function ordersPage(){
   return `<section class="doc"><h1>Orders</h1>${orders.length?`<p>Demo orders placed in this browser.</p><div style="margin-top:26px">${orders.map(o=>`<a class="orow" href="#/order/${esc(o.no)}"><span><b>${esc(o.no)}</b><small>${dfmt(o.date)} · ${o.lines.reduce((x,l)=>x+l.q,0)} ${o.lines.reduce((x,l)=>x+l.q,0)===1?'print':'prints'}</small></span><span class="st" style="color:var(--graphite)">Demo, not shipped</span><b>${money(o.tot)}</b></a>`).join('')}</div>`:`<p>No orders yet. Place a demo order and it will show up here.</p><div class="acts" style="margin-top:26px"><a class="btn" href="#/shop">Browse the gallery</a></div>`}
+  ${briefs.length?`<h2>Demo briefs</h2><div style="margin-top:18px">${briefs.map(d=>`<a class="orow" href="#/brief/${esc(d.no)}"><span><b>${esc(d.no)}</b><small>${d.date?dfmt(d.date)+' · ':''}${CSIZES[d.size][0]} cm · ${STYLES[d.style][1]}</small></span><span class="st" style="color:var(--graphite)">Saved here, not sent</span><b>from $${CSIZES[d.size][1]}</b></a>`).join('')}</div>`:''}
   <h2>Your data</h2><p style="font-size:15px">Cart, saved prints, orders and briefs live only in this browser.</p><button class="link" data-act="wipe">Clear everything saved here</button></section>`;
 }
 
 /* info pages */
 function shipping(){
   return `<section class="doc"><h1>Shipping &amp; <i>returns</i></h1><p>Every print is made to order and leaves the studio within three business days.</p>
-  <h2>Rates</h2><div class="rates">${SHIP.map(([n,d,p])=>`<div><b style="font-weight:500">${n}</b><span>${d}</span><span>$${p}</span></div>`).join('')}<div><b style="font-weight:500">Orders from $${FREE}</b><span>Standard</span><span>Free</span></div></div>
+  <h2>Rates</h2><div class="rates">${SHIP.map(([n,d,p])=>`<div><b style="font-weight:500">${n}</b><span>${d}</span><span>$${p}</span></div>`).join('')}<div><b style="font-weight:500">Orders from $${FREE} after discounts</b><span>Standard</span><span>Free</span></div></div>
   <h2>Packaging</h2><p>Unframed prints travel rolled in a rigid tube. Framed prints are boxed flat with corner guards.</p>
   <h2>Returns</h2><p>Send a print back within 30 days of delivery in its original packaging for a full refund. Commissioned pieces are made for one room and cannot be returned.</p>
   <div class="acts" style="margin-top:30px"><a class="link" href="#/faq">Read the FAQ</a><a class="link" href="#/contact">Ask a question</a></div></section>`;
@@ -589,7 +628,7 @@ function faq(){
 }
 function contact(){
   return `<section class="doc"><h1>Contact</h1><p>Questions about a print, a frame or an order.</p>
-  <form class="cform" id="cform" novalidate><div class="frow c2">${F('ct-name','Name',{ac:'name',opt:1})}${F('ct-mail','Email',{type:'email',ac:'email'})}</div><div class="frow"><div class="fl"><label for="ct-msg">Message</label><textarea class="field" id="ct-msg" rows="5" required></textarea><p class="err" id="e-ct-msg"></p></div></div><button class="btn" type="submit">Send message</button><p class="pmsg" id="ct-ok" aria-live="polite" style="margin-top:14px"></p></form>
+  <form class="cform" id="cform" novalidate><div class="frow c2">${F('ct-name','Name',{ac:'name',opt:1})}${F('ct-mail','Email',{type:'email',ac:'email'})}</div><div class="frow"><div class="fl"><label for="ct-msg">Message</label><textarea class="field" id="ct-msg" rows="5" required aria-describedby="e-ct-msg"></textarea><p class="err" id="e-ct-msg"></p></div></div><button class="btn" type="submit">Send message</button><p class="pmsg" id="ct-ok" aria-live="polite" style="margin-top:14px"></p></form>
   <h2>About this site</h2><p style="font-size:15px">Arti-Fex is a design concept, so messages are not delivered. To reach the designer, see <a class="plain" style="font-size:15px;color:var(--ink)" href="https://www.behance.net/Iryna_chelombitko" target="_blank" rel="noopener">Iryna Chelombitko on Behance</a>.</p></section>`;
 }
 function about(){
@@ -602,7 +641,7 @@ const notfound=()=>`<section class="sent"><h1>Page <i>not found</i></h1><p>This 
 
 /* router */
 const parse=()=>{const h=decodeURIComponent(location.hash.replace(/^#\/?/,'')); const i=h.indexOf('/'); return {h,a:i<0?h:h.slice(0,i),b:i<0?'':h.slice(i+1)}};
-const TITLES={'':'Arti-Fex',shop:'Shop',collections:'Collections',commission:'Commission',about:'About',search:'Search',saved:'Saved',checkout:'Checkout',order:'Order',orders:'Orders',shipping:'Shipping & returns',faq:'FAQ',contact:'Contact'};
+const TITLES={'':'Arti-Fex',shop:'Shop',collections:'Collections',commission:'Commission',about:'About',search:'Search',saved:'Saved',checkout:'Checkout',order:'Order',brief:'Demo brief',orders:'Orders',shipping:'Shipping & returns',faq:'FAQ',contact:'Contact'};
 function view(a,b){
   if(!a) return home();
   if(a==='shop') return shop(b);
@@ -613,6 +652,7 @@ function view(a,b){
   if(a==='commission') return commission();
   if(a==='checkout') return checkout();
   if(a==='order') return order(b);
+  if(a==='brief') return briefPage(b);
   if(a==='orders') return ordersPage();
   if(a==='shipping') return shipping();
   if(a==='faq') return faq();
@@ -632,7 +672,7 @@ function route(){
   const nav=a==='print'?'shop':a;
   $$('[data-nav]').forEach(l=>{const on=l.dataset.nav===nav; l.classList.toggle('on',on); on?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current')});
   const stay=a==='shop'&&lastRoute!==null&&lastRoute.split('/')[0]==='shop';
-  if(lastRoute!==h&&!stay){const y=byClick?0:(pos[h]||0); window.scrollTo({top:y,behavior:'instant'}); if(y) requestAnimationFrame(()=>window.scrollTo({top:y,behavior:'instant'}))}
+  if(lastRoute!==h&&!stay){const y=byClick?0:(pos[h]||0); goY(y); if(y) requestAnimationFrame(()=>goY(y))}
   if(byClick&&lastRoute!==null&&!stay) $('#app').focus({preventScroll:true});
   lastRoute=h; byClick=false; closeMenu(); closeSearch(true);
   document.title=(a==='print'&&ART[+b]?ART[+b][0]:a==='search'?'Search: '+b:TITLES[a]||'Not found')+(a?' · Arti-Fex':' · AI art prints (design concept)');
@@ -645,11 +685,12 @@ function renderCart(){
   const n=count(); $$('[data-badge]').forEach(e=>{e.textContent=n; e.hidden=!n}); $('.icart').setAttribute('aria-label',n?`Open cart, ${n} ${n===1?'item':'items'}`:'Open cart');
   $$('[data-favdot]').forEach(e=>e.hidden=!fav.length);
   $('#items').innerHTML=cart.length?cart.map((l,k)=>`<div class="item"><a class="ph" href="#/print/${l.id}" data-act="cart-close"><img src="s${l.id}.jpg" alt="${esc(ART[l.id][0])}"></a><div><h3>${esc(ART[l.id][0])}</h3><p>${lineName(l)}</p><div class="qty" role="group" aria-label="Quantity"><button data-line="${k}" data-d="-1" aria-label="Decrease quantity">−</button><span>${l.q}</span><button data-line="${k}" data-d="1" aria-label="Increase quantity">+</button></div></div><div class="rt">${money(l.q*price(l.id,l.s,l.f))}<button class="rm" data-line="${k}" data-d="0">Remove</button></div></div>`).join(''):`<div class="empty"><p>Your cart is empty.</p><a class="btn" href="#/shop" data-act="cart-close">Browse the gallery</a></div>`;
-  const sub=total(), left=FREE-sub;
-  $('#cartfoot').innerHTML=cart.length?`<div class="subt"><span>Subtotal</span><span>${money(sub)}</span></div><p class="ship">${left>0?`${money(left)} more for free standard shipping.`:'Free standard shipping on this order.'}</p><div class="bar" aria-hidden="true"><i style="width:${Math.min(100,sub/FREE*100)}%"></i></div><a class="btn wide" href="#/checkout" data-act="cart-close">Checkout</a><p class="demo">Design concept. No payment is taken.</p>`:'';
+  const t=sums(0), base=goods(), left=Math.round((FREE-base)*100)/100;
+  $('#cartfoot').innerHTML=cart.length?`<div class="subt"><span>Subtotal</span><span>${money(t.sub)}</span></div>${t.disc?`<div class="subd"><span>${esc(promo)} discount</span><span>−${money(t.disc)}</span></div>`:''}<p class="ship" aria-live="polite">${left>0?`${money(left)} more for free standard shipping${t.disc?', counted after the discount':''}.`:'Free standard shipping on this order.'}</p><div class="bar" aria-hidden="true"><i style="width:${Math.min(100,base/FREE*100)}%"></i></div><a class="btn wide" href="#/checkout" data-act="cart-close">Checkout</a><p class="demo">Design concept. No payment is taken.</p>`:'';
   $('#cartfoot').style.display=cart.length?'':'none';
 }
 let lastFocus=null;
+function announce(m){let a=$('#sr-live'); if(!a){a=document.createElement('p'); a.id='sr-live'; a.className='vh'; a.setAttribute('aria-live','polite'); document.body.appendChild(a)} a.textContent=''; setTimeout(()=>a.textContent=m,30)}
 function openCart(){lastFocus=document.activeElement; closeSearch(true); renderCart(); $('#drawer').classList.add('open'); $('#scrim').classList.add('open'); $('#drawer').setAttribute('aria-hidden','false'); $('#drawer .x').focus({preventScroll:true}); lock()}
 function closeCart(){const d=$('#drawer'); if(!d.classList.contains('open')) return; d.classList.remove('open'); $('#scrim').classList.remove('open'); d.setAttribute('aria-hidden','true'); lock(); if(lastFocus&&document.contains(lastFocus)) lastFocus.focus({preventScroll:true})}
 function openMenu(){$('#mmenu').classList.add('open'); $('#mmenu').setAttribute('aria-hidden','false'); lock(); $('#mmenu .x').focus({preventScroll:true})}
@@ -669,8 +710,9 @@ function toggleFav(id){
   $$('[data-favdot]').forEach(e=>e.hidden=!fav.length); toast(on?'Saved':'Removed from saved');
   if(parse().a==='saved') paint();
 }
-function ckSync(){const s=$('#sum'); if(!s) return; const keep=document.activeElement&&document.activeElement.id==='promo'; s.innerHTML=sumBox(); const t=sums(ckship); $$('[data-tot2]').forEach(e=>e.textContent=money(t.tot)); const sub=t.sub-t.disc; const r=$$('.radio'); if(r[0]) r[0].lastElementChild.textContent=sub>=FREE?'Free':'$'+SHIP[0][2]; if(keep) $('#promo').focus()}
+function ckSync(){const s=$('#sum'); if(!s) return; const keep=document.activeElement&&document.activeElement.id==='promo'; s.innerHTML=sumBox(); const t=sums(ckship); $$('[data-tot2]').forEach(e=>e.textContent=money(t.tot)); const sub=t.sub-t.disc; const r=$$('.radio'); if(r[0]) r[0].lastElementChild.textContent=sub>=FREE?'Free':'$'+SHIP[0][2]; renderCart(); if(keep) $('#promo').focus()}
 const bad=(el,msg)=>{el.classList.toggle('bad',!!msg); el.setAttribute('aria-invalid',!!msg); const e=$('#e-'+el.id); if(e) e.textContent=msg||''; return !msg};
+const focusField=el=>{try{el.scrollIntoView({block:'center',behavior:'instant'})}catch(e){el.scrollIntoView()} el.focus({preventScroll:true})};
 const isMail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 
 document.addEventListener('click',e=>{
@@ -691,15 +733,16 @@ document.addEventListener('click',e=>{
   if(act==='q+'||act==='q-'){pstate.q=Math.max(1,Math.min(9,pstate.q+(act==='q+'?1:-1))); return paint(`[data-act="${act}"]`)}
   if(act==='add'){const id=+t.dataset.id, {s,f,q}=pstate; const l=cart.find(x=>x.id===id&&x.s===s&&x.f===f); l?l.q=Math.min(9,l.q+q):cart.push({id,s,f,q}); save(); pstate.q=1; paint('[data-act="add"]'); return openCart()}
   if(act==='copy'){const ok=()=>toast('Link copied'); try{navigator.clipboard.writeText(location.href).then(ok,()=>toast('Copy the address from the browser bar'))}catch(x){toast('Copy the address from the browser bar')} return}
-  if(act==='promo'){const i=$('#promo'), v=i.value.trim().toUpperCase(); if(!v){promo=''; LS.set('afx-promo',''); ckSync(); return} if(PROMO[v]){promo=v; LS.set('afx-promo',v); ckSync(); toast('Code applied')} else {const m=$('#pmsg'); m.textContent='That code is not valid.'; m.className='pmsg no'} return}
-  if(act==='brief-new'){cstate.ref=null; paint(); window.scrollTo({top:0,behavior:'instant'}); return}
+  if(act==='promo'){const i=$('#promo'), v=i.value.trim().toUpperCase(); if(!v){promo=''; LS.set('afx-promo',''); ckSync(); return} if(PROMO[v]){promo=v; LS.set('afx-promo',v); ckSync(); toast('Code applied'); const rb=$('[data-act="promo-rm"]'); if(rb) rb.focus({preventScroll:true})} else {const m=$('#pmsg'); m.textContent='That code is not valid.'; m.className='pmsg no'} return}
+  if(act==='promo-rm'){promo=''; LS.set('afx-promo',''); ckSync(); const i=$('#promo'); i.value=''; i.focus({preventScroll:true}); toast('Code removed'); return}
+  if(act==='brief-new'){cstate={size:1,style:0,ref:null}; if(parse().a==='commission'){paint(); goY(0)} else {byClick=true; location.hash='#/commission'} return}
   if(act==='ref-pick') return $('#ref').click();
   if(act==='ref-clear'){cstate.ref=null; $('#ref').value=''; $('#refrow').innerHTML='<button type="button" data-act="ref-pick">Add a reference image</button><span style="color:var(--graphite)">Optional</span>'; return}
   if(act==='wipe'){if(t.dataset.sure){['cart','fav','seen','orders','briefs','addr','promo'].forEach(k=>{try{localStorage.removeItem('afx-'+k)}catch(x){}}); cart=[];fav=[];seen=[];orders=[];briefs=[];promo=''; renderCart(); paint(); toast('Saved data cleared')} else {t.dataset.sure=1; t.textContent='Click again to clear'; setTimeout(()=>{if(document.contains(t)){delete t.dataset.sure; t.textContent='Clear everything saved here'}},4000)} return}
   if('col' in t.dataset){location.hash='#/shop'+(t.dataset.col?'/'+slug(t.dataset.col):''); return}
   if('size' in t.dataset){pstate.s=+t.dataset.size; return paint(`[data-size="${pstate.s}"]`)}
   if('frame' in t.dataset){pstate.f=+t.dataset.frame; return paint(`[data-frame="${pstate.f}"]`)}
-  if('view' in t.dataset){pstate.view=t.dataset.view; return paint(`[data-view="${pstate.view}"]`)}
+  if('view' in t.dataset){const nv=t.dataset.view; if(nv===pstate.view) return; pstate.view=nv; const id=+parse().b, st=$('.gal .big'); if(!st||!ART[id]) return paint(`[data-view="${nv}"]`); st.outerHTML=stageHTML(id); $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===nv)); t.focus({preventScroll:true}); announce(nv==='scale'?`Showing ${SIZES[pstate.s][0]} cm to scale on a wall`:'Showing the print'); return requestAnimationFrame(showStage)}
   if('line' in t.dataset){const k=+t.dataset.line, d=+t.dataset.d; if(d===0) cart.splice(k,1); else{cart[k].q+=d; if(cart[k].q<1) cart.splice(k,1); else if(cart[k].q>9) cart[k].q=9} save(); renderCart(); if(parse().a==='checkout'){cart.length?ckSync():paint()} const nx=$(`[data-line="${Math.min(k,cart.length-1)}"][data-d="${d}"]`)||$('#drawer .x'); nx.focus({preventScroll:true}); return}
   if('csize' in t.dataset){cstate.size=+t.dataset.csize; $$('[data-csize]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.csize===cstate.size)); $('[data-cs]').textContent=CSIZES[cstate.size][0]; $('[data-cp]').textContent='$'+CSIZES[cstate.size][1]; return}
   if('cstyle' in t.dataset){cstate.style=+t.dataset.cstyle; $$('[data-cstyle]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.cstyle===cstate.style)); return}
@@ -717,15 +760,16 @@ document.addEventListener('input',e=>{
 document.addEventListener('submit',e=>{
   const f=e.target; e.preventDefault();
   if(f.id==='sform'){const q=$('#q').value.trim(); if(q){const to='#/search/'+slug(q); if(location.hash===to) closeSearch(); else {byClick=true; location.hash=to}} return}
-  if(f.id==='news'){const i=$('#nmail'), m=$('#e-news'); if(!isMail(i.value.trim())){i.classList.add('bad'); m.textContent='That email looks incomplete.'; i.focus(); return} i.classList.remove('bad'); i.value=''; m.style.color='var(--ink)'; m.textContent='You are on the list. Demo: no email is sent.'; return}
-  if(f.id==='cform'){const mail=$('#ct-mail'), msg=$('#ct-msg'); const a=bad(mail,isMail(mail.value.trim())?'':'Add an email for the reply.'), b=bad(msg,msg.value.trim().length>=5?'':'Write a few words.'); if(!a||!b){(a?msg:mail).focus(); return} f.reset(); $('#ct-ok').className='pmsg ok'; $('#ct-ok').textContent='Message noted. This is a demo, so it was not delivered.'; return}
+  if(f.id==='news'){const i=$('#nmail'), m=$('#e-news'); if(!isMail(i.value.trim())){i.classList.add('bad'); i.setAttribute('aria-invalid','true'); m.textContent='That email looks incomplete.'; focusField(i); return} i.classList.remove('bad'); i.removeAttribute('aria-invalid'); i.value=''; m.style.color='var(--ink)'; m.textContent='You are on the list. Demo: no email is sent.'; return}
+  if(f.id==='cform'){const mail=$('#ct-mail'), msg=$('#ct-msg'); const a=bad(mail,isMail(mail.value.trim())?'':'Add an email for the reply.'), b=bad(msg,msg.value.trim().length>=5?'':'Write a few words.'); if(!a||!b){focusField(a?msg:mail); return} f.reset(); $('#ct-ok').className='pmsg ok'; $('#ct-ok').textContent='Message noted. This is a demo, so it was not delivered.'; return}
   if(f.id==='brief'){
     const idea=$('#idea'), mail=$('#cmail'), name=$('#cname'); const iv=idea.value.trim(), mv=mail.value.trim(); let ok=true;
-    idea.classList.toggle('bad',iv.length<10); $('#e-idea').textContent=iv.length<10?'Describe the piece in a sentence or two.':''; if(iv.length<10) ok=false;
-    const mok=isMail(mv); mail.classList.toggle('bad',!mok); $('#e-mail').textContent=mok?'':'Add an email so the sketches have somewhere to go.'; if(!mok) ok=false;
-    if(!ok){(iv.length<10?idea:mail).focus(); return}
-    const d={no:'BR-'+String(Date.now()).slice(-5),idea:iv,mail:mv,name:name.value.trim(),size:cstate.size,style:cstate.style,ref:cstate.ref}; briefs=[d,...briefs].slice(0,20); LS.set('afx-briefs',briefs);
-    $('#app').innerHTML=sent(d); window.scrollTo({top:0,behavior:'instant'}); $('#app').focus({preventScroll:true}); return
+    idea.classList.toggle('bad',iv.length<10); idea.setAttribute('aria-invalid',iv.length<10); $('#e-idea').textContent=iv.length<10?'Describe the piece in a sentence or two.':''; if(iv.length<10) ok=false;
+    const mok=isMail(mv); mail.classList.toggle('bad',!mok); mail.setAttribute('aria-invalid',!mok); $('#e-mail').textContent=mok?'':'Add an email so the sketches have somewhere to go.'; if(!mok) ok=false;
+    if(!ok){focusField(iv.length<10?idea:mail); return}
+    let no; do{no='BR-'+Math.floor(10000+Math.random()*90000)}while(briefs.some(x=>x.no===no));
+    const d={no,date:new Date().toISOString(),idea:iv,mail:mv,name:name.value.trim(),size:cstate.size,style:cstate.style,ref:cstate.ref}; briefs=[d,...briefs].slice(0,20); LS.set('afx-briefs',briefs);
+    cstate={size:1,style:0,ref:null}; byClick=true; location.hash='#/brief/'+no; return
   }
   if(f.id==='ckform'){
     if(!cart.length) return paint();
@@ -733,7 +777,7 @@ document.addEventListener('submit',e=>{
     let first=null; const chk=(el,msg)=>{if(!bad(el,msg)&&!first) first=el};
     chk(g('email'),isMail(v('email'))?'':'Add an email for the order confirmation.');
     Object.keys(need).forEach(k=>chk(g(k),v(k)?'':need[k]));
-    if(first){first.focus(); return}
+    if(first){focusField(first); return}
     const addr={fn:v('fn'),ln:v('ln'),addr:v('addr'),apt:v('apt'),city:v('city'),zip:v('zip'),country:g('country').value,phone:v('phone'),email:v('email')}; LS.set('afx-addr',addr);
     const t=sums(ckship), now=new Date(); let no; do{no='AF-'+Math.floor(10000+Math.random()*90000)}while(orders.some(o=>o.no===no));
     const o={no,date:now.toISOString(),email:addr.email,addr,lines:cart.map(l=>({...l,p:price(l.id,l.s,l.f)})),sub:t.sub,disc:t.disc,promo,ship:t.ship,shipName:SHIP[ckship][0],tot:t.tot,eta:[addDays(now,SHIP[ckship][3]+3).toISOString(),addDays(now,SHIP[ckship][4]+3).toISOString()]};
@@ -741,6 +785,7 @@ document.addEventListener('submit',e=>{
   }
 });
 document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target&&e.target.id==='promo'){e.preventDefault(); const b=$('[data-act="promo"]'); if(b) b.click(); return}
   if(e.key==='Escape'){closeLb(); closeCart(); closeSearch(); closeMenu(); return}
   if(e.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)&&!e.metaKey&&!e.ctrlKey){e.preventDefault(); return openSearch()}
   if(e.key!=='Tab') return;
